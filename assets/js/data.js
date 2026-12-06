@@ -138,10 +138,9 @@ window.SITE = {
       url: "https://coursera.org/verify/OX22J1VRTEK4",
       link: { en: "Verify", ar: "تحقق" } },
     { title: { en: "Computer Trainer Experience Certificate, Daroob Al-Najah Institute", ar: "شهادة خبرة مدرّب حاسوب، معهد دروب النجاح" },
-      date: { en: "August 2024", ar: "أغسطس 2024",
-      url: "https://coursera.org/verify/OX22J1VRTEK4",
-      link: { en: "Verify", ar: "تحقق" } }
-    },
+      date: { en: "August 2024", ar: "أغسطس 2024" },
+      url: "https://drive.google.com/file/d/1T5AdDL1TGUvcYx2e58Xl6cRFSKRQl0bq/view?usp=sharing",
+      link: { en: "Verify", ar: "تحقق" } },
     { title: { en: "ISO/IEC 27001 Lead Auditor, The Knowledge Academy", ar: "ISO/IEC 27001 Lead Auditor، The Knowledge Academy" },
       date: { en: "In progress", ar: "قيد الدراسة" } }
   ],
