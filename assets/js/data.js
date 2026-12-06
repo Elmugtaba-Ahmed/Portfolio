@@ -33,7 +33,7 @@ window.SITE = {
 
   /* ---------- روابط التواصل: أضف سطراً لأي حساب جديد ---------- */
   social: [
-    { label: "LinkedIn", url: "https://linkedin.com/in/mugtab-ahmed-127b1224a" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/mugtaba-ahmed-127b1224a/" },
     { label: { en: "Email", ar: "البريد" }, url: "mailto:mog.v97@gmail.com" },
     { label: "WhatsApp", url: "https://wa.me/966542587013" }
     // { label: "GitHub",    url: "https://github.com/USERNAME" },
