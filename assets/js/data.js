@@ -112,7 +112,7 @@ window.SITE = {
       title: "Athena Flowers",
       desc: {
         en: "Mobile app for the company's flower shop, available on Google Play and the App Store. I coordinate with the developers on bugs, updates and the services behind it.",
-        ar: "تطبيق جوال لمتجر الورد الخاص بالشركة، متوفر على Google Play وApp Store. أتنسّق مع المطورين في الأخطاء والتحديثات والخدمات التي يقوم عليها."
+        ar: "تطبيق جوال لمتجر الورد الخاص بالشركة، متوفر على Google Play وApp Store. أنسق مع المطورين في الأخطاء والتحديثات والخدمات التي يقوم عليها."
       },
       tags: ["Mobile App", "AWS", "Cloudflare"],
       links: [
