@@ -12,7 +12,7 @@ window.SITE = {
   },
   tagline: {
     en: "Keeping IT operations, business systems, and digital infrastructure running smoothly.",
-    ar: "أُبقي عمليات تقنية المعلومات وأنظمة الأعمال والبنية الرقمية تعمل بسلاسة."
+    ar: "أحرص إن كل الأنظمة التقنية وأنظمة العمل والشبكات تشتغل بشكل مستمر."
   },
   location: { en: "Khobar, Saudi Arabia", ar: "الخبر، المملكة العربية السعودية" },
   photo: "assets/img/photo.webp",
